@@ -1,5 +1,12 @@
 # 光学科研文献智能体 · Agentic RAG
 
+[English](README_EN.md) | **简体中文**
+
+[![License: MIT](https://img.shields.io/github/license/dai428/optics-rag-agent)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/dai428/optics-rag-agent)](https://github.com/dai428/optics-rag-agent/releases)
+[![Backend](https://img.shields.io/badge/Backend-LangGraph%20%2B%20FastAPI-009688)](app/rag_graph.py)
+[![Frontend](https://img.shields.io/badge/Frontend-React%2018%20%2B%20TypeScript-61DAFB)](frontend/README.md)
+
 > 面向**光学 / 液晶偏振测量（LCVR）**垂直领域的科研文献问答智能体。
 > 不是「能跑通」的玩具——每一层优化都有**实测的评测数字**兜底。
 >
